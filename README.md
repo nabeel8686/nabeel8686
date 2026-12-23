@@ -24,3 +24,7 @@ SalaryLark also includes free calculators for people working in the UAE. I built
 - [UAE ILOE calculator](https://salarylark.com/uae-iloe-calculator/) — estimate involuntary loss of employment insurance amounts
 
 These are educational estimates, not legal or financial advice.
+
+## 2027 budget planner
+
+Disclosure: this is my personal project. For a ready-made full-year payday system, see the [SalaryLark Premium Planner 2027 ($19.95)](https://gujjar677.gumroad.com/l/rdytay), and the free tools at [salarylark.com](https://salarylark.com).
