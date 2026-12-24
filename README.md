@@ -28,3 +28,6 @@ These are educational estimates, not legal or financial advice.
 ## 2027 budget planner
 
 Disclosure: this is my personal project. For a ready-made full-year payday system, see the [SalaryLark Premium Planner 2027 ($19.95)](https://gujjar677.gumroad.com/l/rdytay), and the free tools at [salarylark.com](https://salarylark.com).
+
+**Launch offer:** For the first 20 buyers, the SalaryLark Premium Planner 2027 is $9.99 with code `LAUNCH999`: https://gujjar677.gumroad.com/l/rdytay?offer_code=LAUNCH999
+
