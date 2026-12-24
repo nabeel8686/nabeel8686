@@ -31,3 +31,14 @@ Disclosure: this is my personal project. For a ready-made full-year payday syste
 
 **Launch offer:** For the first 20 buyers, the SalaryLark Premium Planner 2027 is $9.99 with code `LAUNCH999`: https://gujjar677.gumroad.com/l/rdytay?offer_code=LAUNCH999
 
+
+## UK & USA paycheck questions I'm exploring
+
+- [UK take-home pay calculator](https://salarylark.com/uk-take-home-pay-calculator/) — what does a £60,000 London salary really pay monthly after tax, National Insurance and pension?
+- [US paycheck calculator by state](https://salarylark.com/) — same salary, Texas vs California vs New York: how much does state tax change your deposit?
+- [W-4 withholding calculator](https://salarylark.com/w4-withholding-calculator/) — refund in April or more in every paycheck?
+- [1099 vs W-2 calculator](https://salarylark.com/1099-vs-w2-calculator/) — what hourly rate actually beats a salary offer?
+
+**Planner:** [SalaryLark Premium Planner 2027](https://salarylark.com/premium-planner/) is $9.99 with code `LAUNCH999` (regular $19.95, one-time).
+
+Question: which surprises you more — UK deductions or US state tax? Open an issue or try a calculator and tell me what was unclear. Estimates only, not tax advice.
